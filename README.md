@@ -2,8 +2,6 @@
 
 # Project Overview
 
-The Automatic Sorting System is an embedded systems and mechatronics project designed to automatically classify and sort objects based on their colour and metal properties.
-
 The system uses a Raspberry Pi with a Pi Camera for colour detection and a metal sensor for metal detection. Based on the detected object, the Raspberry Pi communicates with an Arduino Uno through UART communication. The Arduino controls the conveyor belt using an L298N motor driver, while the Raspberry Pi controls three servo motors to divert red, green and blue objects into their respective collection bins.
 
 Metal objects are transported to a separate collection bin without activating any servo motor.
