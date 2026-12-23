@@ -126,7 +126,7 @@ void setup()
 }
 
 
-// ---------------- MAIN LOOP ----------------
+//MAIN LOOP
 void loop()
 {
     // Receive commands from Raspberry Pi
